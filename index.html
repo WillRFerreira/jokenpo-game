@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Jokenpô</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>✊ Jokenpô ✋</h1>
+        <p>Escolha sua jogada!</p>
+
+        <section class="opcoes">
+
+            <button onclick="jogar('pedra')">
+                ✊
+                <span>Pedra</span>
+            </button>
+
+            <button onclick="jogar('papel')">
+                ✋
+                <span>Papel</span>
+            </button>
+
+            <button onclick="jogar('tesoura')">
+                ✌️
+                <span>Tesoura</span>
+            </button>
+
+        </section>
+
+        <section class="resultado">
+            <h2>Resultado</h2>
+
+            <p id="jogador">Você: -</p>
+            <p id="computador">Computador: -</p>
+
+            <h3 id="mensagem">Faça sua escolha!</h3>
+        </section>
+
+        <section class="placar">
+            <p>Você: <span id="pontosJogador">0</span></p>
+            <p>Computador: <span id="pontosComputador">0</span></p>
+        </section>
+
+        <button class="reiniciar" onclick="reiniciar()">
+            Reiniciar jogo
+        </button>
+
+    </main>
+
+</body>
+</html>
